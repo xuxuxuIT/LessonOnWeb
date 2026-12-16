@@ -1,3 +1,4 @@
+import UseReducer from "./components/TodoList";
 import { useStore, actions } from "./store";
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
           <li key={todo.id}>{todo.title}</li>
         ))}
       </ul>
+      <UseReducer />
     </div>
   );
 }
