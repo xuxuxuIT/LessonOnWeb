@@ -1,9 +1,9 @@
 import Paragraph from "./Paragraph";
 
-export default function Content({ theme }) {
+export default function Content() {
   return (
     <div>
-      <Paragraph theme={theme} />
+      <Paragraph />
     </div>
   );
 }
