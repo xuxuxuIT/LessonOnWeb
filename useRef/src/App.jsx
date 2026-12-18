@@ -1,26 +1,16 @@
-import { useRef, useState } from "react";
-// moi ham khi duoc goi luon tao ra mot pham vi moi
+import { useRef } from "react";
+
 function App() {
-  const [count, setCount] = useState(60);
-  let timerId = useRef();
+  const inputRef = useRef(null);
 
-  const handleStart = () => {
-    timerId.current = setInterval(() => {
-      setCount((prevCount) => prevCount - 1);
-    }, 1000);
-    console.log("Start ->", timerId.current);
-  };
-
-  const handleStop = () => {
-    clearInterval(timerId.current);
-    console.log("Stop ->", timerId.current);
+  const handleFocus = () => {
+    inputRef.current.focus();
   };
 
   return (
-    <div style={{ padding: 20 }}>
-      <h1>{count}</h1>
-      <button onClick={handleStart}>Start</button>
-      <button onClick={handleStop}>Stop</button>
+    <div>
+      <input ref={inputRef} type="text" />
+      <button onClick={handleFocus}>Focus Input</button>
     </div>
   );
 }
