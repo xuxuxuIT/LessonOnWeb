@@ -4,7 +4,7 @@ function App() {
   const inputRef = useRef(null);
 
   const handleFocus = () => {
-    inputRef.current.focus();
+    inputRef.current.focus(); // document.querySelector("input").focus();
   };
 
   return (
