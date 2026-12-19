@@ -10,7 +10,7 @@ function App() {
 
   return (
     <div style={{ padding: "10px 20px" }}>
-      <Content />
+      <Content count={count} />
       <h1>{count}</h1>
       <button onClick={increase}>Click me</button>
     </div>
