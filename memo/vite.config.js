@@ -1,10 +1,10 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 
 function App() {
   const [count, setCount] = useState(0);
   const [name, setName] = useState("");
 
-  const expensiveCalculation = () => {
+  const result = useMemo(() => {
     console.log("Calculating...");
 
     let total = 0;
@@ -14,9 +14,7 @@ function App() {
     }
 
     return total;
-  };
-
-  const result = expensiveCalculation();
+  }, []);
 
   return (
     <div>
